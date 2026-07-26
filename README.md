@@ -1,91 +1,118 @@
-# Akanksha Finance Dashboard
+# 💎 Lumina — Smart Wealth & Expense Studio
 
-A responsive, modern personal finance dashboard built with React, Vite, Tailwind CSS, and Recharts.
+A responsive, modern personal finance dashboard built with **React 19**, **Vite**, **Tailwind CSS v4**, **Framer Motion**, and **Recharts**.
 
-## Description
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fsuggi720%2Flumina-expense-tracker)
 
-lumina  Finance Dashboard is a polished finance management interface that helps users understand their cashflow, budgets, net worth, savings goals, and recurring subscriptions at a glance. It is built as a demo application to showcase interactive charts, currency switching, and responsive layout behavior for both desktop and mobile.
+---
 
-## Overview
+## 🌟 Overview & Key Features
 
-This project is a finance operating system (Finance OS) demo app designed to visualize cashflow, budgets, net worth, saving goals, subscriptions, and transaction activity.
+Lumina is a premium finance operating system (Finance OS) designed to visualize cashflow, budgets, net worth, savings goals, subscriptions, and transaction activity seamlessly.
 
-Key features:
-- Dashboard overview with net worth, spending, budget envelopes, and health metrics
-- Transaction management with a live activity feed and add-transaction modal
-- Budget and savings goal tracking with dynamic progress and visual summaries
-- Recurring subscriptions and upcoming bill reminders
-- Currency switching between USD, EUR, and INR
-- Mobile-responsive layout with a hidden sidebar on smaller screens
-- Command palette, toast notifications, and animated UI interactions
+- 📊 **Interactive Financial Dashboard**: Net worth, cash flow analysis, budget progress, and spend categories.
+- 💳 **Transaction Management**: Activity feeds, real-time filtering, export/import features, and transaction entry modal.
+- 🎯 **Budget & Goal Tracking**: Target savings trackers with progress indicators.
+- 📅 **Recurring Subscriptions**: Upcoming bill alerts and monthly subscription management.
+- 💱 **Multi-Currency Support**: Switch display formatting between **USD ($)**, **EUR (€)**, and **INR (₹)** on the fly.
+- 📱 **Fully Responsive Layout**: Premium dark/light themes with mobile-optimized drawer navigation.
+- 🚀 **Vercel Ready**: Pre-configured with `vercel.json` for zero-configuration instant deployment.
 
-## Built With
+---
 
-- React 19
-- Vite 8
-- Tailwind CSS 4 (via `@tailwindcss/postcss`)
-- Recharts for charts and visualizations
-- Framer Motion for animated transitions
-- Lucide React icons
+## 🛠️ Stack & Required Modules
 
-## Project Structure
+The required modules for this project are listed in `package.json`:
 
-- `src/App.jsx` — application entry point and active tab routing
-- `src/context/FinanceContext.jsx` — global state, computed financial metrics, and UI control hooks
-- `src/components/layout/Sidebar.jsx` — main navigation panel and currency picker
-- `src/components/layout/Navbar.jsx` — top header with search, export/import, and mobile menu toggle
-- `src/components/layout/Layout.jsx` — page layout with responsive content space and drawer fallback
-- `src/components/dashboard/` — dashboard widgets, charts, and insights cards
-- `src/components/transactions/` — transaction list, add transaction modal, and filters
-- `src/components/budgets/` — budgets overview and budget editor
-- `src/components/goals/` — savings goals and goal deposits
-- `src/components/analytics/` — deeper analytics views and charts
-- `src/components/subscriptions/` — recurring subscription management
-- `src/data/mockFinanceData.js` — mock finance demo data used by the app
-- `src/utils/formatters.js` — currency formatting and helper utilities
+- **Core**: `React 19`, `React DOM`
+- **Build Tool**: `Vite 8`
+- **Styling**: `Tailwind CSS v4`, `@tailwindcss/postcss`, `PostCSS`, `Autoprefixer`, `clsx`, `tailwind-merge`
+- **Icons & Visuals**: `Lucide React`, `Canvas Confetti`
+- **Animations**: `Framer Motion`
+- **Data Visualization**: `Recharts`
 
-## Scripts
+---
 
+## 📦 How to Install Modules & Run Locally
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/suggi720/lumina-expense-tracker.git
+cd lumina-expense-tracker
+```
+
+### 2. Install all required dependencies
 ```bash
 npm install
+```
+
+### 3. Run the development server
+```bash
 npm run dev
-npm run build
-npm run preview
 ```
 
-## Development
-
-1. Clone the repository.
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-4. Open the app in your browser at the URL shown by Vite.
-
-## Build
-
-Generate a production-ready build:
-
+### 4. Build for Production
 ```bash
 npm run build
 ```
 
-Preview the production build:
+---
 
+## 🚀 How to Deploy on Vercel
+
+This repository is optimized for **1-click deployment on Vercel**:
+
+### Option A: Via Vercel Dashboard (Recommended)
+1. Go to [vercel.com](https://vercel.com) and log in with your GitHub account.
+2. Click **Add New** ➔ **Project**.
+3. Import the repository **`suggi720/lumina-expense-tracker`**.
+4. Vercel will automatically detect the **Vite** framework settings:
+   - **Framework Preset**: Vite
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
+   - **Install Command**: `npm install`
+5. Click **Deploy**. Your website will be live in seconds!
+
+### Option B: Via Vercel CLI
 ```bash
-npm run preview
+npm install -g vercel
+vercel
 ```
 
-## Notes
+---
 
-- The app uses mock finance data for demonstration and testing.
-- Currency conversion is handled in the UI with display formatting for USD, EUR, and INR.
-- The sidebar is hidden on mobile screens and accessed through the navbar mobile menu.
+## 📂 Project Structure
 
-## License
+```
+lumina-expense-tracker/
+├── public/                 # Static assets (favicons, icons)
+├── src/
+│   ├── assets/             # Images and SVG graphics
+│   ├── components/         # Modular React components
+│   │   ├── analytics/      # Analytics views & custom charts
+│   │   ├── budgets/        # Budget envelope cards & modal editors
+│   │   ├── common/         # Buttons, Badges, Cards, Modals, Toasts
+│   │   ├── dashboard/      # Financial widgets & summaries
+│   │   ├── goals/          # Savings goals trackers
+│   │   ├── layout/         # Header Navbar, Sidebar, Layout container
+│   │   ├── subscriptions/  # Subscription trackers
+│   │   ├── transactions/   # Transaction list & add modal
+│   │   └── views/          # Main view routing wrappers
+│   ├── context/            # Global state context (FinanceContext)
+│   ├── data/               # Mock financial datasets
+│   ├── utils/              # Currency formatters & math helpers
+│   ├── App.jsx             # Main App layout & tab navigation
+│   ├── index.css           # Global Tailwind CSS styles
+│   └── main.jsx            # Application entry point
+├── package.json            # Project dependencies and npm scripts
+├── vite.config.js          # Vite build configuration
+├── tailwind.config.js      # Tailwind CSS configuration
+├── vercel.json             # Vercel deployment & rewrite configuration
+└── README.md               # Project documentation
+```
 
-This project is provided as-is for demo and learning purposes.
+---
+
+## 📄 License
+
+This project is open-source and free for personal and educational use.
