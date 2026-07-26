@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-paper: #020617;
+    --bg-sidebar: #07111f;
+    --border-soft: #1f2937;
+    --accent-sage: #4ade80;
+    --text-ink: #f8fafc;
+    --text-muted: #cbd5e1;
+    --text-subtle: #94a3b8;
+    --surface: #0f172a;
+    --surface-strong: #111827;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--bg-paper);
+    color: var(--text-ink);
+  }
+
+  body {
+    margin: 0;
+    background:
+      radial-gradient(circle at top left, rgba(15, 23, 42, 0.9), transparent 36%),
+      var(--bg-paper);
+    color: var(--text-ink);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+.bg-white { background-color: var(--surface) !important; }
+.bg-paper-50 { background-color: #0f172a !important; }
+.bg-paper-100 { background-color: #111827 !important; }
+.bg-paper-200 { background-color: #1e293b !important; }
+.bg-paper-300 { background-color: #334155 !important; }
+.border-paper-200 { border-color: #334155 !important; }
+.border-paper-300 { border-color: #475569 !important; }
+.text-ink { color: var(--text-ink) !important; }
+.text-ink-muted { color: var(--text-muted) !important; }
+.text-ink-subtle { color: var(--text-subtle) !important; }
+.shadow-soft-sm { box-shadow: 0 10px 30px -16px rgba(2, 8, 23, 0.75) !important; }
+.shadow-soft-md { box-shadow: 0 20px 45px -22px rgba(2, 8, 23, 0.9) !important; }
+.shadow-floating { box-shadow: 0 30px 70px -25px rgba(2, 8, 23, 0.95) !important; }
+
+.glass-panel {
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(71, 85, 105, 0.8);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Glassmorphism & Soft Card Panels */
+.soft-card {
+  background-color: #0f172a;
+  border: 1px solid #1f2937;
+  border-radius: 24px;
+  box-shadow: 0 4px 20px -2px rgba(2, 8, 23, 0.45);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.soft-card:hover {
+  box-shadow: 0 12px 30px -4px rgba(2, 8, 23, 0.55);
+}
+
+.num-font {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shimmer Loader */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer-bg {
+  background: linear-gradient(90deg, #F3F2EE 25%, #EBE8E1 50%, #F3F2EE 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+}
